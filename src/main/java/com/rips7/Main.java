@@ -1,0 +1,15 @@
+package com.rips7;
+
+import com.rips7.day.Day;
+
+import java.util.List;
+
+public class Main {
+    private static final boolean RUN_ALL_DAYS = true;
+    private static final List<Day<?, ?>> DAYS = List.of();
+
+    public static void main(String[] args) {
+        if (RUN_ALL_DAYS) DAYS.forEach(Day::run);
+        else DAYS.getLast().run();
+    }
+}
