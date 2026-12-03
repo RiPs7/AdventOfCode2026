@@ -22,4 +22,22 @@ public class Util {
         }
     }
 
+    public record Grid<T>(T[][] data) {
+
+        public int height() {
+            return data.length;
+        }
+
+        public int width() {
+            return data[0].length;
+        }
+
+        public T get(final int r, final int c) {
+            if (r < 0 || r > data.length - 1 || c < 0 || c > data[r].length - 1) {
+                return null;
+            }
+            return data[r][c];
+        }
+    }
+
 }
